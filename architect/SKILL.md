@@ -128,7 +128,7 @@ Key TypeScript types: `src/shared/types.ts` (`AgentDraft`, `RoutineRecord`,
 `WorkspaceRecord`, `HomeConfig`).
 
 App skills for chat-driven single edits (not full topology):
-`resources/Skills/creating-custom-agents`, `managing-routines`,
+`resources/Skills/agents`, `routines`,
 `creating-skills`.
 
 ## 3. Skills packages
@@ -147,8 +147,8 @@ Tools, steps, do-nots.
 ```
 
 Reserved / internal slugs — do not create or overwrite:
-`creating-custom-agents`, `creating-skills`,
-`managing-routines`,
+`agents`, `creating-skills`,
+`routines`,
 `browser`, `officecli`, `image-generator`, `loop`.
 
 Install helpers must resolve the skills root from the **catalog source file**
@@ -242,7 +242,7 @@ Multi-agent design rules:
 - Later steps receive prior results as context; prompts may use `{{prev}}`.
 - Workspace-scoped step `agent_id`s must be **members** of that workspace.
 - `once` value is a future local `YYYY-MM-DDTHH:mm` (no timezone suffix). The routine turns off after that run.
-- Full JSON authoring detail: `resources/Skills/managing-routines/SKILL.md`.
+- Full JSON authoring detail: `resources/Skills/routines/SKILL.md`.
 
 - `installMissingSeeds` — write only if file absent; **never overwrite**
 - Main scope: home `routines/`
@@ -331,8 +331,8 @@ Hide/rename only — do not delete feature code.
 
 ## Knobs
 
-- Agent draft fields: `resources/Skills/creating-custom-agents/SKILL.md`
-- Routines schema: `resources/Skills/managing-routines/SKILL.md`
+- Agent draft fields: `resources/Skills/agents/SKILL.md`
+- Routines schema: `resources/Skills/routines/SKILL.md`
 - Skill authoring: `resources/Skills/creating-skills/SKILL.md`
 - Shared types: `src/shared/types.ts`
 - Bootstrap / commit / workspace PM: `electron/main/bootstrap.ts`
